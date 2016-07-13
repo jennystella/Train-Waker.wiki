@@ -74,12 +74,14 @@ _planing your game_
 #### Week 2
 _finishing a playable build_
 
-- Creating and finishing the function for the sprites to respond according to the stops
+- Create and finish the function for the sprites to respond according to the stops
 
-- Implementing the scores
+- Add in game assets to the scene
+
+- Implement scores
 
 #### Week 3
-- Finish implementing the scores
+- Finish implementing scores
 
 - Start on game over
 
@@ -98,7 +100,7 @@ _starting the polish_
 
 - Add in start menu
 
-- Implementing sounds
+- Implement sounds
 
 - Getting a light node to shine on the train light when it is green and yellow
 
