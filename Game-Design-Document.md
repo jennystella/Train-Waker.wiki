@@ -48,7 +48,6 @@ The player interacts with the game by tapping on the passengers.
 #### Classes/SKS
  Classes
 - Game Scene Class
-- Train Door Class
  
 SKS
 - Game Scene SKS
@@ -69,14 +68,16 @@ _planing your game_
 
 - Implementing a type of timer to control speed at which the train light colour switches
 
-- Add in a visual effect that hides the timer but also shows that the train arriving close to the stop (possibly dots lighting up)
+- Add in a visual effect that hides the timer countdown bar but also shows that the train arriving close to the stop (dots lighting up)
+
+- Start on function for sprites to respond to the stops 
 
 - Ensuring that, at the end of the week, the timer will be able to speed up in later rounds (the increased speed of the rounds will be implemented in the weeks to come)
 
 #### Week 2
 _finishing a playable build_
 
-- Create and finish the function for the sprites to respond according to the stops
+- Finish the function for the sprites to respond according to the stops
 
 - Add in game assets to the scene
 
