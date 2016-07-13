@@ -69,6 +69,8 @@ _planing your game_
 
 - Implementing a type of timer to control speed at which the train light colour switches
 
+- Add in a visual effect that hides the timer but also shows that the train arriving close to the stop (possibly dots lighting up)
+
 - Ensuring that, at the end of the week, the timer will be able to speed up in later rounds (the increased speed of the rounds will be implemented in the weeks to come)
 
 #### Week 2
