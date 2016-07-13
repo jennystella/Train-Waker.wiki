@@ -63,41 +63,48 @@ The overall milestones of first playable build, core gameplay, and polish are ju
 #### Week 1
 _planing your game_
 
--Finish up GDD
+- Finish up GDD
 
-- Creating and finishing the function of train stop/light
+- Getting train light to change colours (green, yellow, default gray)
+
+- Implementing a type of timer to control speed at which the train light colour switches
+
+- Ensuring that, at the end of the week, the timer will be able to speed up in later rounds (the increased speed of the rounds will be implemented in the weeks to come)
 
 #### Week 2
 _finishing a playable build_
 
--Creating and finishing the function for the sprites to respond according to the stops
+- Creating and finishing the function for the sprites to respond according to the stops
 
--Implementing the scores
+- Implementing the scores
 
 #### Week 3
--Finish implementing the scores
+- Finish implementing the scores
 
--Start on game over
+- Start on game over
 
--Work on speed of level
+- Work on speed of level
+  - Adjust and quicken the countdown timer at a certain point in the game
 
 #### Week 4
 _goals for the week, should be finishing all core gameplay_
 
--Finish game over
+- Finish game over
 
--Add in pause function and menu
+- Add in pause function and menu
 
 #### Week 5
 _starting the polish_
 
--Add in start menu
+- Add in start menu
 
--Implementing sounds
+- Implementing sounds
+
+- Getting a light node to shine on the train light when it is green and yellow
 
 #### Week 6
 _submitting to the App Store_
 
--Fixing up any bugs
+- Fixing up any bugs
 
 [Back to top ^](#)
