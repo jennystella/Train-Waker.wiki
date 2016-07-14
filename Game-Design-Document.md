@@ -86,10 +86,10 @@ _finishing a playable build_
 #### Week 3
 - Finish implementing scores
 
+- Start on game over
+
 - Work on speed of level
   - Adjust and quicken the countdown timer at a certain point in the game
-
-- Start on game over
 
 #### Week 4
 _goals for the week, should be finishing all core gameplay_
