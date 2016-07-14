@@ -98,10 +98,12 @@ _goals for the week, should be finishing all core gameplay_
 
 - Add in pause function and menu
 
+- Add in start menu
+
 #### Week 5
 _starting the polish_
 
-- Add in start menu
+- Add in background for window*
 
 - Implement sounds
 
