@@ -73,12 +73,15 @@ _planing your game_
 - Start on function for passenger sprites to respond to the stops 
  - Add in cloud and thought signal assets
  - Make function for thought signals (i.e. exclamation mark, sleeping sign) to randomly appear in cloud bubbles
+
 - Ensuring that, at the end of the week, the timer will be able to speed up in later rounds (the increased speed of the rounds will be implemented in the weeks to come)
 
 #### Week 2
 _finishing a playable build_
 
 - Finish the function for the sprites to respond according to the stops
+ - Add in random generator for the passengers to either be sleeping or wanting to be woken up
+ - Making sure that if no passengers want to get off, then at least one should
 
 - Add in game assets to the scene
 
