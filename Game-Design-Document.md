@@ -64,9 +64,9 @@ _planing your game_
 
 - Finish up GDD
 
-- Getting train light to change colours (green, yellow, default gray)
+- Getting train light to change colors (green, yellow, default gray)
 
-- Implementing a type of timer to control speed at which the train light colour switches
+- Implementing a type of timer to control speed at which the train light color switches
 
 - Add in a visual effect that hides the timer countdown bar but also shows that the train arriving close to the stop (dots lighting up)
 
@@ -85,12 +85,13 @@ _finishing a playable build_
 
 - Add in game assets to the scene
 
-- Implement scores
+- Implement basic scores
 
 #### Week 3
-- Finish implementing scores
 
-- Start on game over
+-Add game over
+
+- Add in high scores
 
 - Work on speed of level
   - Adjust and quicken the countdown timer at a certain point in the game
@@ -98,16 +99,18 @@ _finishing a playable build_
 #### Week 4
 _goals for the week, should be finishing all core gameplay_
 
-- Finish game over
-
 - Add in pause function and menu
 
 - Add in start menu
 
+- Add in background for window
+ - Add in options for users if they would like to change background of the view in the train window
+
+
 #### Week 5
 _starting the polish_
 
-- Add in background for window*
+- Finish implementing background of window view
 
 - Implement sounds
 
