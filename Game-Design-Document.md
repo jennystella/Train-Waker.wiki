@@ -89,7 +89,7 @@ _finishing a playable build_
 
 #### Week 3
 
--Add game over
+- Add game over
 
 - Add in high scores
 
