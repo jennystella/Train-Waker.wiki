@@ -105,6 +105,7 @@ _goals for the week, should be finishing all core gameplay_
 
 - Add in background for window
  - Add in options for users if they would like to change background of the view in the train window
+  - Implement infinite scroller for the background to move while train is
 
 
 #### Week 5
