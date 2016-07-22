@@ -83,25 +83,26 @@ _finishing a playable build_
  - Add in random generator for the passengers to either be sleeping or wanting to be woken up
  - Making sure that if no passengers want to get off, then at least one should
 
-- Add in game assets to the scene
-
 - Implement basic scores
-
-#### Week 3
 
 - Add game over
 
-- Add in high scores
+#### Week 3
 
 - Work on speed of level
   - Adjust and quicken the countdown timer at a certain point in the game
+
+- Add in game assets to the scene
+
+- Add in start menu
+
 
 #### Week 4
 _goals for the week, should be finishing all core gameplay_
 
 - Add in pause function and menu
 
-- Add in start menu
+- Add in high scores
 
 - Add in background for window
  - Add in options for users if they would like to change background of the view in the train window
