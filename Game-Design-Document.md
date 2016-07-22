@@ -89,22 +89,28 @@ _finishing a playable build_
 
 #### Week 3
 
-- Work on speed of level
-  - Adjust and quicken the countdown timer at a certain point in the game
+- Finish game over function
+
+- Make the Game Challenging
+ - Speed of level = Adjust and quicken the countdown timer at a certain point in the game
+ - Add more seats/passengers = Expand the seats to the other side and make door in the centre*
 
 - Add in game assets to the scene
+ - Humans
+ - Dogs
 
 - Add in start menu
 
-
 #### Week 4
 _goals for the week, should be finishing all core gameplay_
+
+- Finish start menu
 
 - Add in pause function and menu
 
 - Add in high scores
 
-- Add in background for window
+- Add in background for window*
  - Add in options for users if they would like to change background of the view in the train window
   - Implement infinite scroller for the background to move while train is
 
@@ -112,11 +118,11 @@ _goals for the week, should be finishing all core gameplay_
 #### Week 5
 _starting the polish_
 
-- Finish implementing background of window view
+- Finish implementing background of window view*
 
 - Implement sounds
 
-- Getting a light node to shine on the train light when it is green and yellow
+- Getting a light node to shine on the train light when it is green and yellow*
 
 #### Week 6
 _submitting to the App Store_
