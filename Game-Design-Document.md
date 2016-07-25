@@ -91,7 +91,7 @@ _finishing a playable build_
 
 - Finish game over function
 
-- Add in start menu
+- Add in start menu (with store menu option)
 
 - Make the Game Challenging
  - Speed of level = Adjust and quicken the countdown timer at a certain point in the game
