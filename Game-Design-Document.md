@@ -91,34 +91,31 @@ _finishing a playable build_
 
 - Finish game over function
 
+- Add in start menu
+
 - Make the Game Challenging
  - Speed of level = Adjust and quicken the countdown timer at a certain point in the game
- - Add more seats/passengers = Expand the seats to the other side and make door in the centre*
+ - Add more seats/passengers = Expand the seats to the other side and make door in the centre
+ - Implement coin score
+ - Create store where users may purchase sprites with coins* (maybe stories, maybe location/background... will determine later)
+ - Implement function to add in sprites to the scene*
 
-- Add in game assets to the scene
- - Humans
- - Dogs
-
-- Add in start menu
 
 #### Week 4
 _goals for the week, should be finishing all core gameplay_
 
-- Finish start menu
+- Add in high scores
 
 - Add in pause function and menu
 
-- Add in high scores
-
-- Add in background for window*
+- Add in background for window** (not sure)
  - Add in options for users if they would like to change background of the view in the train window
   - Implement infinite scroller for the background to move while train is
-
 
 #### Week 5
 _starting the polish_
 
-- Finish implementing background of window view*
+- Finish implementing background of window view**
 
 - Implement sounds
 
