@@ -97,10 +97,15 @@ _finishing a playable build_
 
 - Make the Game Challenging
  - Speed of level = Adjust and quicken the countdown timer at a certain point in the game
- - Add more seats/passengers = Expand the seats to the other side and make door in the centre
- - Implement coin score
- - Create store where users may purchase sprites with coins* (maybe stories, maybe location/background... will determine later)
+ - Implement coins
+ - Add in bar that counts down and changes colours instead of color changing square
+ - Background of train door
+
  - Implement function to add in sprites to the scene*
+ - Add more seats/passengers = Expand the seats to the other side and make door in the centre
+
+ - Create store where users may purchase sprites with coins* (maybe stories, maybe location/background... will determine later)
+
 
 
 #### Week 4
