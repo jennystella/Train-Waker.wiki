@@ -93,6 +93,8 @@ _finishing a playable build_
 
 - Add in start menu (with store menu option)
 
+- Add in pause menu
+
 - Make the Game Challenging
  - Speed of level = Adjust and quicken the countdown timer at a certain point in the game
  - Add more seats/passengers = Expand the seats to the other side and make door in the centre
